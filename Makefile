@@ -176,6 +176,9 @@ mkfs/mkfs: mkfs/mkfs.c $K/fs.h $K/param.h
 .PRECIOUS: %.o
 
 UPROGS=\
+	$U/_sleep\
+	$U/_sixfive\
+	$U/_find\
 	$U/_cat\
 	$U/_echo\
 	$U/_forktest\
@@ -275,6 +278,9 @@ UEXTRA=
 ifeq ($(LAB),util)
 	UEXTRA += user/findtest.sh
 	UEXTRA += user/sixfive.txt
+	UPROGS += $U/_sleep
+	UPROGS += $U/_sixfive
+	UPROGS += $U/_find
 	UPROGS += $U/_memdump
 endif
 
